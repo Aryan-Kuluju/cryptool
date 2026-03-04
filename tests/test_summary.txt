@@ -1,0 +1,19 @@
+Total: 14
+Passed: 14
+Failed: 0
+Skipped: 0
+
+tests.test_aes_kdf.test_derive_and_use_key	passed	0.049s
+tests.test_aes_module.test_package_encrypt_decrypt_roundtrip	passed	0.001s
+tests.test_aes_module.test_package_invalid_alg	passed	0.000s
+tests.test_crypto_basics.test_aes_encrypt_decrypt	passed	0.000s
+tests.test_crypto_basics.test_rsa_encrypt_decrypt	passed	0.094s
+tests.test_hybrid_encryption.test_encrypt_decrypt_ok	passed	0.578s
+tests.test_hybrid_encryption.test_wrong_recipient_fails	passed	0.768s
+tests.test_hybrid_encryption.test_tamper_ciphertext_fails	passed	0.171s
+tests.test_hybrid_streaming.test_hybrid_streaming_roundtrip	passed	0.212s
+tests.test_signature_and_pki.test_sign_verify_ok	passed	0.343s
+tests.test_signature_and_pki.test_replay_detected	passed	0.738s
+tests.test_signature_and_pki.test_revoked_cert_fails	passed	0.436s
+tests.test_toolkit.test_sign_verify_multi_user_with_crl_and_replay	passed	0.642s
+tests.test_toolkit.test_hybrid_encrypt_decrypt_and_tamper	passed	0.461s

@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "alg": "AES-256-GCM+RSA-OAEP-SHA256",
+  "nonce": "UxgBc7EeN1jazaZV",
+  "ciphertext": "v+6SZKuTirWQKQj8YOWu6awi5A1UuhuUcvW/bFcucg==",
+  "encrypted_keys": {
+    "bob": "T+PvpiYBpkpHvZyEnuGk7ki2HqjK5e+1mEtuUXtjP5JrZjfCeKIYKZAUk+S5ubaFUfHuiZcOwOZRAUwVTQ407aIUq9lSabheAYDjVy4YA8TiYz1gfHOlinaSvqwz3tMDx5CtFUzNoTviLMrqpkDzjzCyIWtOAMVYOHm+OyPO8EFF8U8tKysYa0iZQZVs3xiUWAu3BoaTUybn1Olmlt/xBRPqGE4Nkztv2ApF/AuGn+EbIPsnO8n2NzuiXD31rRVA++ro9QRhEUKwYWWLtABPWc8lO+7jZpnzolLJnPULNzZ2xTK5TCJf81zhd8vVS/kH9pe8Gjlm1F3nIYHhhH8QyiSKolWsWVIqgLFzUVc+7ds8LdQu4Ppd5X/lIpFLzUH6y1lcTInfE4Wf2B12Tf3pzt5sO5N03Wq64HI3vKnM7osu9aeMNkfj9Or6Ne7hWCpgAZWZ4+xQI9P3Qu1lOj+Swu6C7mfppolWAw3v6K+nZITlELnhkLn/iKtbpQTTh0G5"
+  },
+  "original_name": "msg.txt"
+}
